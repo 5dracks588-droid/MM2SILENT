@@ -2315,9 +2315,9 @@ local SelectedMapVote = "1"
 local AutoForceMapVote = false
 
 local MapVoteCoords = {
-    ["1"] = Vector3.new(26, 507, 50),
-    ["2"] = Vector3.new(14, 507, 52),
-    ["3"] = Vector3.new(2, 507, 50)
+    ["1"] = Vector3.new(-377, 26, 359),
+    ["2"] = Vector3.new(-367, 26, 357),
+    ["3"] = Vector3.new(-358, 26, 358)
 }
 
 FarmTab:Dropdown({
