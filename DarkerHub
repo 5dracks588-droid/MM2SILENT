@@ -3,7 +3,7 @@ local WindUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Footag
 --// Window
 local Window = WindUI:CreateWindow({
     Title = "Murder Mystery 2",
-    Icon = "rbxassetid://136317579102886",
+    Icon = "rbxassetid://136314961652085",
     Author = "Red 💢", 
     Folder = "MM2WindUI",
     Size = UDim2.fromOffset(580,430),
@@ -32,7 +32,7 @@ pcall(function()
         bgImage.Name = "MenuWallpaper"
         bgImage.Size = UDim2.fromScale(1, 1)
         bgImage.Position = UDim2.fromScale(0, 0)
-        bgImage.Image = "rbxassetid://127460636748259" 
+        bgImage.Image = "rbxassetid://126839596309252" 
         bgImage.BackgroundTransparency = 1
         bgImage.ImageTransparency = 0
         bgImage.ScaleType = Enum.ScaleType.Crop
@@ -47,7 +47,7 @@ end)
 
 Window:EditOpenButton({
     Title = "Open Menu",
-    Icon = "rbxassetid://136317579102886",
+    Icon = "rbxassetid://136314961652085",
     CornerRadius = UDim.new(0.5, 0),
     StrokeThickness = 3, 
     Color = ColorSequence.new({
