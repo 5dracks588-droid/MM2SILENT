@@ -4,7 +4,7 @@ local WindUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Footag
 local Window = WindUI:CreateWindow({
     Title = "Murder Mystery 2",
     Icon = "rbxassetid://136317579102886",
-    Author = "赤 👻", 
+    Author = "Red 💢", 
     Folder = "MM2WindUI",
     Size = UDim2.fromOffset(580,430),
     Transparent = false,
@@ -51,7 +51,7 @@ Window:EditOpenButton({
     CornerRadius = UDim.new(0.5, 0),
     StrokeThickness = 3, 
     Color = ColorSequence.new({
-        ColorSequenceKeypoint.new(0, Color3.fromRGB(140, 0, 0)),
+        ColorSequenceKeypoint.new(0, Color3.fromRGB(120, 120, 120)),
         ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
     }),
     OnlyMobile = false,
@@ -163,8 +163,8 @@ WindUI:AddTheme({
     Outline = Color3.fromRGB(255, 255, 255),
     Text = Color3.fromRGB(255, 255, 255),
     Placeholder = Color3.fromRGB(122, 122, 122),
-    Button = Color3.fromRGB(140, 0, 0),
-    Icon = Color3.fromRGB(140, 0, 0)
+    Button = Color3.fromRGB(120, 120, 120),
+    Icon = Color3.fromRGB(120, 120, 120)
 })
 
 -- Aplica o tema criado
@@ -481,7 +481,7 @@ local function ToggleThrowButtonGui(enable)
         local StrokeGradient = Instance.new("UIGradient")
         StrokeGradient.Color = ColorSequence.new({
             ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
-            ColorSequenceKeypoint.new(0.5, Color3.fromRGB(140, 0, 0)),
+            ColorSequenceKeypoint.new(0.5, Color3.fromRGB(120, 120, 120)),
             ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
         })
         StrokeGradient.Parent = UIStroke
@@ -683,7 +683,7 @@ local function ToggleShootButtonGui(enable)
         local StrokeGradient = Instance.new("UIGradient")
         StrokeGradient.Color = ColorSequence.new({
             ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
-            ColorSequenceKeypoint.new(0.5, Color3.fromRGB(140, 0, 0)),
+            ColorSequenceKeypoint.new(0.5, Color3.fromRGB(120, 120, 120)),
             ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
         })
         StrokeGradient.Parent = UIStroke
@@ -1850,7 +1850,7 @@ SheriffTab:Toggle({
             local StrokeGradient = Instance.new("UIGradient")
             StrokeGradient.Color = ColorSequence.new({
                 ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
-                ColorSequenceKeypoint.new(0.5, Color3.fromRGB(140, 0, 0)),
+                ColorSequenceKeypoint.new(0.5, Color3.fromRGB(120, 120, 120)),
                 ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
             })
             StrokeGradient.Parent = UIStroke
@@ -2674,7 +2674,7 @@ local function ToggleFpsGui(enable)
         local StrokeGradient = Instance.new("UIGradient")
         StrokeGradient.Color = ColorSequence.new({
             ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
-            ColorSequenceKeypoint.new(0.5, Color3.fromRGB(140, 0, 0)),
+            ColorSequenceKeypoint.new(0.5, Color3.fromRGB(120, 120, 120)),
             ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
         })
         StrokeGradient.Parent = UIStroke
@@ -2744,7 +2744,7 @@ local function TogglePingGui(enable)
         local StrokeGradient = Instance.new("UIGradient")
         StrokeGradient.Color = ColorSequence.new({
             ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
-            ColorSequenceKeypoint.new(0.5, Color3.fromRGB(140, 0, 0)),
+            ColorSequenceKeypoint.new(0.5, Color3.fromRGB(120, 120, 120)),
             ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
         })
         StrokeGradient.Parent = UIStroke
@@ -3316,7 +3316,7 @@ PlayerTab:Toggle({
             local StrokeGradient = Instance.new("UIGradient")
             StrokeGradient.Color = ColorSequence.new({
                 ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
-                ColorSequenceKeypoint.new(0.5, Color3.fromRGB(140, 0, 0)),
+                ColorSequenceKeypoint.new(0.5, Color3.fromRGB(120, 120, 120)),
                 ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
             })
             StrokeGradient.Parent = UIStroke
