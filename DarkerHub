@@ -3,51 +3,19 @@ local WindUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Footag
 --// Window
 local Window = WindUI:CreateWindow({
     Title = "Murder Mystery 2",
-    Icon = "rbxassetid://136314961652085",
+    Icon = "Crown",
     Author = "Red 💢", 
     Folder = "MM2WindUI",
     Size = UDim2.fromOffset(580,430),
-    Transparent = false,
+    Transparent = true,
     Theme = "Dark",
     SideBarWidth = 200,
     MinimizeKey = Enum.KeyCode.RightControl
 })
 
--- ==========================================
--- WALLPAPER DO WINDUI (CORRIGIDO E VISÍVEL)
--- ==========================================
-pcall(function()
-    local mainFrame = Window.UIElements and Window.UIElements.Main or Window.Frame or Window.Container
-    
-    if not mainFrame and Window.Root then
-        mainFrame = Window.Root:FindFirstChildOfClass("Frame")
-    end
-    
-    if mainFrame then
-        if mainFrame:FindFirstChild("MenuWallpaper") then
-            mainFrame.MenuWallpaper:Destroy()
-        end
-        
-        local bgImage = Instance.new("ImageLabel")
-        bgImage.Name = "MenuWallpaper"
-        bgImage.Size = UDim2.fromScale(1, 1)
-        bgImage.Position = UDim2.fromScale(0, 0)
-        bgImage.Image = "rbxassetid://126839596309252" 
-        bgImage.BackgroundTransparency = 1
-        bgImage.ImageTransparency = 0
-        bgImage.ScaleType = Enum.ScaleType.Crop
-        bgImage.ZIndex = 1
-        bgImage.Parent = mainFrame
-
-        local uiCorner = Instance.new("UICorner")
-        uiCorner.CornerRadius = UDim.new(0, 15)
-        uiCorner.Parent = bgImage
-    end
-end)
-
 Window:EditOpenButton({
     Title = "Open Menu",
-    Icon = "rbxassetid://136314961652085",
+    Icon = "Crown",
     CornerRadius = UDim.new(0.5, 0),
     StrokeThickness = 3, 
     Color = ColorSequence.new({
